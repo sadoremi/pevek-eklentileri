@@ -1,31 +1,10 @@
 [
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=belgeselx.com&sz=128",
-        "fileHash": "sha256-c2439162e8f652563b98bed93393a0b9f1de434153be73ac7d92762e90ce200a",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=fullhdfilmizlesene.now&sz=128",
+        "fileHash": "sha256-db481908968d3046721871be62a2d8d7c83cfd47d091f130e960e004239c69c4",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sadoremi/pevek-eklentileri",
-        "fileSize": 132538,
-        "status": 1,
-        "language": "tr",
-        "authors": [
-            "sadoremi"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 12006,
-        "internalName": "BelgeselX",
-        "description": "BelgeselX (belgeselx.com) \u2014 P\u00eavek ile \u00fcretildi",
-        "url": "https://raw.githubusercontent.com/sadoremi/pevek-eklentileri/builds/BelgeselX.cs3",
-        "name": "BelgeselX"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=filmmodu.cc&sz=128",
-        "fileHash": "sha256-2bd864804866156457af3e433600707826e96f9f5af2f0ba04a8a090eb23f400",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/sadoremi/pevek-eklentileri",
-        "fileSize": 132703,
+        "fileSize": 132656,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -34,14 +13,14 @@
         "tvTypes": [
             "Movie",
             "TvSeries",
-            "Documentary",
             "Anime",
+            "Documentary",
             "Live"
         ],
-        "version": 12007,
-        "internalName": "Filmmodu",
-        "description": "Filmmodu (filmmodu.cc) \u2014 P\u00eavek ile \u00fcretildi",
-        "url": "https://raw.githubusercontent.com/sadoremi/pevek-eklentileri/builds/Filmmodu.cs3",
-        "name": "Filmmodu"
+        "version": 12005,
+        "internalName": "FullHDFilmizlesene",
+        "description": "FullHDFilmizlesene (fullhdfilmizlesene.now) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/sadoremi/pevek-eklentileri/builds/FullHDFilmizlesene.cs3",
+        "name": "FullHDFilmizlesene"
     }
 ]
