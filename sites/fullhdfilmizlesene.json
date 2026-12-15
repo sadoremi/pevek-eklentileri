@@ -6,7 +6,7 @@
   "lang": "tr",
   "types": ["Movie", "TvSeries", "Anime", "Documentary", "Live", "Music"],
   "iconUrl": "",
-  "version": 5,
+  "version": 6,
   "headers": {},
   "search": {
     "url": "{mainUrl}/arama/{query}",
@@ -84,7 +84,7 @@
     "followDepth": 2,
     "referer": null,
     "useExtractors": true,
-    "capturedHosts": [],
+    "capturedHosts": ["img.fullhdfilmizlesene.now"],
     "ajax": []
   },
   "nuvio": {
