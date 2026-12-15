@@ -11,7 +11,4 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/sadoremi/p
 
 ## Siteler
 - **BelgeselX** — https://belgeselx.com
-- **BelgeselX** — https://belgeselx.com
 
-## Paketler
-- **belgesel**: belgeselx
