@@ -4,9 +4,9 @@
   "name": "FullHDFilmizlesene",
   "mainUrl": "https://www.fullhdfilmizlesene.now",
   "lang": "tr",
-  "types": ["Movie", "TvSeries", "Anime", "Documentary", "Live", "Music"],
+  "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 6,
+  "version": 8,
   "headers": {},
   "search": {
     "url": "{mainUrl}/arama/{query}",
