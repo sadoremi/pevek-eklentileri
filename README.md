@@ -9,6 +9,5 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/sadoremi/pevek-eklentileri/builds/manifest.json`
 
-## Siteler (2)
-- BelgeselX — https://belgeselx.com
-- Filmmodu — https://filmmodu.cc
+## Siteler (1)
+- FullHDFilmizlesene — https://www.fullhdfilmizlesene.now
