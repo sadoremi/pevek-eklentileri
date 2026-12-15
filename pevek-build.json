@@ -1,12 +1,11 @@
 {
-  "builtAt": "2026-12-15T15:59:31.472Z",
+  "builtAt": "2026-12-15T20:52:10.401Z",
   "repo": "sadoremi/pevek-eklentileri",
-  "sites": 2,
+  "sites": 1,
   "bundles": 0,
   "cloudstreamModules": [
-    "BelgeselX",
-    "Filmmodu"
+    "FullHDFilmizlesene"
   ],
-  "nuvioProviders": 2,
+  "nuvioProviders": 1,
   "errors": []
 }
