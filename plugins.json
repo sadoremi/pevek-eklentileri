@@ -19,5 +19,29 @@
         "description": "BelgeselX (belgeselx.com) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/sadoremi/pevek-eklentileri/builds/BelgeselX.cs3",
         "name": "BelgeselX"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=filmmodu.cc&sz=128",
+        "fileHash": "sha256-c5e3b2d461239abdf8e00481b8257989e98bd024e23b6dcad94328a1fdb68b1f",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/sadoremi/pevek-eklentileri",
+        "fileSize": 132689,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "sadoremi"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Documentary",
+            "Anime",
+            "Live"
+        ],
+        "version": 12006,
+        "internalName": "Filmmodu",
+        "description": "Filmmodu (filmmodu.cc) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/sadoremi/pevek-eklentileri/builds/Filmmodu.cs3",
+        "name": "Filmmodu"
     }
 ]
