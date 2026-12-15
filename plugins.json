@@ -1,10 +1,10 @@
 [
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=fullhdfilmizlesene.now&sz=128",
-        "fileHash": "sha256-db481908968d3046721871be62a2d8d7c83cfd47d091f130e960e004239c69c4",
+        "fileHash": "sha256-4f581e69c69c07d869e309dc7e361cc1347d6da4d8f02dda21a430b8663c61af",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sadoremi/pevek-eklentileri",
-        "fileSize": 132656,
+        "fileSize": 132611,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -12,12 +12,9 @@
         ],
         "tvTypes": [
             "Movie",
-            "TvSeries",
-            "Anime",
-            "Documentary",
-            "Live"
+            "TvSeries"
         ],
-        "version": 12005,
+        "version": 12008,
         "internalName": "FullHDFilmizlesene",
         "description": "FullHDFilmizlesene (fullhdfilmizlesene.now) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/sadoremi/pevek-eklentileri/builds/FullHDFilmizlesene.cs3",
