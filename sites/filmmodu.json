@@ -6,7 +6,7 @@
   "lang": "tr",
   "types": ["Movie", "TvSeries", "Documentary", "Anime", "Live"],
   "iconUrl": "",
-  "version": 6,
+  "version": 7,
   "headers": {},
   "search": {
     "url": "{mainUrl}/ || {mainUrl}/yabanci-dizi-izle-hd || {mainUrl}/populer-filmler || {mainUrl}/yabanci-filmler-izle-hd || {mainUrl}/yeni-filmler",
@@ -79,7 +79,7 @@
     "followDepth": 2,
     "referer": null,
     "useExtractors": true,
-    "capturedHosts": [],
+    "capturedHosts": ["vidmixi.com"],
     "ajax": []
   },
   "nuvio": {
