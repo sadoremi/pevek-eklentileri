@@ -1,0 +1,12 @@
+{
+  "builtAt": "2026-12-15T15:14:18.354Z",
+  "repo": "sadoremi/pevek-eklentileri",
+  "sites": 1,
+  "bundles": 1,
+  "cloudstreamModules": [
+    "BelgeselX",
+    "BelgeselPaket"
+  ],
+  "nuvioProviders": 1,
+  "errors": []
+}
