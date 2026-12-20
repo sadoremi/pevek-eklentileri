@@ -4,9 +4,9 @@
   "name": "BelgeselX",
   "mainUrl": "https://belgeselx.com",
   "lang": "tr",
-  "types": ["Movie", "TvSeries", "Anime", "Documentary", "Music", "Live"],
+  "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 11,
+  "version": 13,
   "headers": {},
   "search": {
     "url": "{mainUrl}/arama?q={query}",
