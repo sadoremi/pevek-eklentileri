@@ -11,4 +11,5 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/sadoremi/p
 
 ## Siteler
 - **BelgeselX** — https://belgeselx.com
+- **çizgi max** — https://cizgimax.online
 
