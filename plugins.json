@@ -1,10 +1,10 @@
 [
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=belgeselx.com&sz=128",
-        "fileHash": "sha256-b3ddc09c8f570c166c26722c51c46d3b648b0d9fc45170ecef29cdec45ccc3bc",
+        "fileHash": "sha256-0464840bd216f34d8b0cd8a9cb3320efba918fd68a2091838b1a9441d5b4ca9f",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sadoremi/pevek-eklentileri",
-        "fileSize": 132415,
+        "fileSize": 132450,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -14,7 +14,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12013,
+        "version": 12014,
         "internalName": "BelgeselX",
         "description": "BelgeselX (belgeselx.com) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/sadoremi/pevek-eklentileri/builds/BelgeselX.cs3",
