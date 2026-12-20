@@ -10,5 +10,5 @@ Tek dokunuşla ekle: [cloudstreamrepo://raw.githubusercontent.com/sadoremi/pevek
 Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/sadoremi/pevek-eklentileri/builds/manifest.json`
 
 ## Siteler
-- **FullHDFilmizlesene** — https://www.fullhdfilmizlesene.now
+- **BelgeselX** — https://belgeselx.com
 
