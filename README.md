@@ -10,4 +10,4 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/sadoremi/pevek-eklentileri/builds/manifest.json`
 
 ## Siteler (1)
-- FullHDFilmizlesene — https://www.fullhdfilmizlesene.now
+- BelgeselX — https://belgeselx.com

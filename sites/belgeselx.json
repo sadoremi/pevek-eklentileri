@@ -1,73 +1,57 @@
 {
   "schema": 1,
-  "id": "fullhdfilmizlesene",
-  "name": "FullHDFilmizlesene",
-  "mainUrl": "https://www.fullhdfilmizlesene.now",
+  "id": "belgeselx",
+  "name": "BelgeselX",
+  "mainUrl": "https://belgeselx.com",
   "lang": "tr",
-  "types": ["Movie", "TvSeries"],
+  "types": ["Movie", "TvSeries", "Anime", "Documentary", "Music", "Live"],
   "iconUrl": "",
-  "version": 8,
+  "version": 11,
   "headers": {},
   "search": {
-    "url": "{mainUrl}/arama/{query}",
+    "url": "{mainUrl}/arama?q={query}",
     "method": "GET",
     "body": null,
-    "item": "li.film",
+    "item": "a.px-card",
     "title": "h2@text || [class*=title]@text || img@alt",
-    "href": "a@href",
+    "href": "@href",
     "poster": "img@src",
-    "year": "span@text~~^\\(?((?:19|20)\\d{2})\\)?$",
+    "year": null,
     "headers": null
   },
   "mainPage": [
     {
       "name": "Son Eklenenler",
       "url": "{mainUrl}/",
-      "item": "div.owl-item"
-    },
-    {
-      "name": "En İyiler",
-      "url": "{mainUrl}/en-cok-izlenen-filmler",
-      "item": "li.film"
-    },
-    {
-      "name": "Listeler",
-      "url": "{mainUrl}/film-listeleri",
-      "item": "li.film"
-    },
-    {
-      "name": "Seriler",
-      "url": "{mainUrl}/seri-filmler",
-      "item": "li.film"
-    },
-    {
-      "name": "Trend Filmler",
-      "url": "{mainUrl}/trend-filmler",
-      "item": "li.film"
-    },
-    {
-      "name": "Popüler Filmler",
-      "url": "{mainUrl}/populer-filmler",
-      "item": "li.film"
+      "item": "a.px-toplist-item"
     }
   ],
   "load": {
     "title": "h1@text || meta[property=og:title]@content || title@text",
     "poster": "meta[property=og:image]@content",
-    "plot": "meta[name=description]@content",
+    "plot": "meta[property=og:description]@content || meta[name=description]@content",
     "year": null,
     "tags": null,
-    "episodes": null,
+    "episodes": {
+      "item": "div.px-season-pane a.px-ep-card",
+      "href": "@href",
+      "name": "@text",
+      "season": null,
+      "episode": null,
+      "seasonPages": null,
+      "poster": null,
+      "plot": null
+    },
     "rating": null,
     "duration": null,
     "actors": null,
     "trailer": null,
     "background": null,
     "recommendations": {
-      "item": "li.film",
-      "title": "h2@text || [class*=title]@text || img@alt",
+      "item": "div.row > div",
+      "title": "img@alt || a@text || @text",
       "href": "a@href",
-      "poster": "img@data-srcset~~^(\\S+)"
+      "poster": "img@src"
     }
   },
   "links": {
@@ -84,7 +68,7 @@
     "followDepth": 2,
     "referer": null,
     "useExtractors": true,
-    "capturedHosts": ["img.fullhdfilmizlesene.now"],
+    "capturedHosts": [],
     "ajax": []
   },
   "nuvio": {
