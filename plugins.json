@@ -1,10 +1,10 @@
 [
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=fullhdfilmizlesene.now&sz=128",
-        "fileHash": "sha256-4f581e69c69c07d869e309dc7e361cc1347d6da4d8f02dda21a430b8663c61af",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=belgeselx.com&sz=128",
+        "fileHash": "sha256-951b412aa2aa60ca459692726dcb51fd7053bea9a1c75dd7817862bf27ddc340",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sadoremi/pevek-eklentileri",
-        "fileSize": 132611,
+        "fileSize": 132435,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -12,12 +12,15 @@
         ],
         "tvTypes": [
             "Movie",
-            "TvSeries"
+            "TvSeries",
+            "Anime",
+            "Documentary",
+            "Live"
         ],
-        "version": 12008,
-        "internalName": "FullHDFilmizlesene",
-        "description": "FullHDFilmizlesene (fullhdfilmizlesene.now) \u2014 P\u00eavek ile \u00fcretildi",
-        "url": "https://raw.githubusercontent.com/sadoremi/pevek-eklentileri/builds/FullHDFilmizlesene.cs3",
-        "name": "FullHDFilmizlesene"
+        "version": 12011,
+        "internalName": "BelgeselX",
+        "description": "BelgeselX (belgeselx.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/sadoremi/pevek-eklentileri/builds/BelgeselX.cs3",
+        "name": "BelgeselX"
     }
 ]
