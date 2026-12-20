@@ -6,7 +6,7 @@
   "lang": "tr",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 14,
+  "version": 15,
   "headers": {},
   "search": {
     "url": "{mainUrl}/arama?q={query}",
@@ -68,7 +68,14 @@
     "followDepth": 2,
     "referer": null,
     "useExtractors": true,
-    "capturedHosts": ["fonts.googleapis.com"],
+    "capturedHosts": [
+      "fonts.googleapis.com",
+      "youtube.googleapis.com",
+      "play.google.com",
+      "content-workspacevideo-pa.googleapis.com",
+      "dailymotion.com",
+      "odnoklassniki.ru"
+    ],
     "ajax": []
   },
   "nuvio": {
