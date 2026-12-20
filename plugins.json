@@ -20,5 +20,29 @@
         "description": "BelgeselX (belgeselx.com) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/sadoremi/pevek-eklentileri/builds/BelgeselX.cs3",
         "name": "BelgeselX"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=cizgimax.online&sz=128",
+        "fileHash": "sha256-a23785778de214d632107158afd930cc776d9b8e6f645e4162c581eea2cab24e",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/sadoremi/pevek-eklentileri",
+        "fileSize": 132776,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "sadoremi"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Documentary",
+            "Anime",
+            "Live"
+        ],
+        "version": 12005,
+        "internalName": "CizgiMax",
+        "description": "\u00e7izgi max (cizgimax.online) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/sadoremi/pevek-eklentileri/builds/CizgiMax.cs3",
+        "name": "CizgiMax"
     }
 ]
